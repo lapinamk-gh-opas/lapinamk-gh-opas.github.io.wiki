@@ -1,6 +1,6 @@
 # GitHub-oppaan päivitysopas
 
-Tämä ohje on tarkoitettu opiskelijoille ja ylläpitäjille, jotka päivittävät Lapin AMK:n Git ja GitHub-opasta.
+Tämä ohje on tarkoitettu opiskelijoille ja ylläpitäjille, jotka päivittävät Lapin AMKn Git ja GitHub-opasta.
 Oppaan avulla pyritään varmistamaan, että päivitykset tehdään johdonmukaisesti ja turvallisesti.
 
 # 📁 1. Repositorion rakenne
@@ -146,6 +146,8 @@ Pidä viesti lyhyenä ja informatiivisena — sen tulisi kertoa mitä teit ja mi
   
 ## 🚀 2.5 Tee Pull Request
 
+Repositorion _main_-haara on suojattu _branch protection rule_:lla joka estää suoran puskemisen mainiin. Tästä syystä käytä yhdistämiseen aina PR.
+
 1. Puske haarasi GitHubiin:
    git push -u origin dev/feature
 2. Avaa GitHubissa Pull requests → New pull request  
@@ -165,16 +167,37 @@ Pidä viesti lyhyenä ja informatiivisena — sen tulisi kertoa mitä teit ja mi
 
 # 🧾 5. Versiointi
 
-Oppaan versio merkitään info.html-tiedostoon ja päivitetään jokaisen isomman muutoksen yhteydessä tyylillä
+Oppaan versio merkitään info.html-tiedostoon ja päivitetään jokaisen isomman muutoksen yhteydessä tyylillä  
 _Päivitys V1.1 xx.xx.xxxx_
 
 ---
 
 # ⚙️ 6. Työkalut ja suositukset
 
-* VS Code + Live Server-lisäosa paikalliseen testaukseen
-* GitLens-lisäosa näyttää IDE:ssä kätevästi git blamen
-* GitHub Desktop helpottaa branchien hallintaa
+### 🧰 Perustyökalut
+* Visual Studio Code - ensisijainen editori koodin muokkaamiseen
+* GitHub Desktop - helpottaa branchien hallintaa ja commitien tekemistä graafisesti
+
+
+## 🧩 Visual Studio Code -lisäosat  
+
+
+### 💻 Live Server  
+
+Mahdollistaa HTML-sivujen **paikallisen testauksen** suoraan selaimessa.  
+Kun lisäosa on asennettu, avaa projektin HTML-tiedosto ja paina **Go Live** editorin alareunasta.
+
+
+
+### 🔤 Oikoluku (Code Spell Checker)
+
+Lisäosa Code Spell Checker auttaa havaitsemaan kirjoitusvirheitä koodissa, kommenteissa ja teksteissä.  
+Suosittelemme myös Finnish-lisäosaa, joka laajentaa tarkistuksen suomen kieleen.
+
+Oikolukuun lisätyt sanat tallennetaan tiedostoon **.vscode/settings.json** kohtaan **cSpell.words**.  
+Uusia sanoja voi lisätä klikkaamalla virheelliseksi merkattua sanaa hiiren oikealla ja valitsemalla **Spelling → Add Word to Workspace Settings**.
+
+
 
 ### 💅 Koodin muotoilu (Prettier)
 
@@ -201,7 +224,27 @@ Lisäksi projektin **.vscode/settings.json**-tiedoston rivi: **"editor.formatOnS
 | **endOfLine**                 | `lf`     | Käytetään Unix-tyyppistä rivinvaihtoa (`\n`) kaikissa tiedostoissa.     |
 
 ---
+# 🌐 7. Hakunäkyvyyden ja kanavien hallinta
+Oppaan näkyvyyttä ja ulkoisia kanavia hallitaan kahdessa palvelussa:   
+**Google Search Console** ja **YouTube-kanava**.  
 
-# 📚 7. Lisämateriaalit
+Molempiin palveluihin on pääsy vain valtuutetuille ylläpitäjille.  
+Jos tarvitset pääsyn, **pyydä kutsu ohjaajaltasi tai tiimiläiseltä**, jolla on ylläpitäjän oikeudet.
+
+## 🔍 Google Search Console
+
+Opas on lisätty Google Search Consoleen, joka seuraa sivuston näkyvyyttä ja hakutulosten kattavuutta:  
+👉 [Google Search Console – lapinamk-gh-opas.github.io](https://search.google.com/search-console?utm_source=about-page&resource_id=https://lapinamk-gh-opas.github.io/) 
+
+
+## 🎥 YouTube-kanava
+
+Oppaalla on oma YouTube-kanava, jota käytetään oppaan videoiden julkaisuun:  
+👉 [Lapin AMK GitHub-opas – YouTube](https://www.youtube.com/@lapinamk-gh-opas)
+
+
+---
+
+# 📚 8. Lisämateriaalit
 
 Gitin ja Githubin viralliset dokumentaatiot [oppaan linkit](https://lapinamk-gh-opas.github.io/advanced/further-info.html#links)-osiosta.
