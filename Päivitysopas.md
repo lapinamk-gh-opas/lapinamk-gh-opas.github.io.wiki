@@ -176,6 +176,30 @@ _Päivitys V1.1 xx.xx.xxxx_
 * GitLens-lisäosa näyttää IDE:ssä kätevästi git blamen
 * GitHub Desktop helpottaa branchien hallintaa
 
+### 💅 Koodin muotoilu (Prettier)
+
+Projekti käyttää koodin muotoiluun **Prettieriä**, jonka asetukset löytyvät projektin juuresta tiedostosta **.prettierrc**.  
+
+Jotta Prettier muotoilee koodin automaattisesti aina tallennuksen yhteydessä, tarvitset VS Codeen lisäosan **Prettier – Code formatter**.  
+
+Lisäksi projektin **.vscode/settings.json**-tiedoston rivi: **"editor.formatOnSave": true** sallii Prettier muotoilla koodia automaattisesti aina tallennuksen yhteydessä.
+
+### Prettierin konfiguraation selitykset:
+
+| Asetus                        | Arvo     | Selitys                                                                 |
+| :---------------------------- | :------- | :---------------------------------------------------------------------- |
+| **printWidth**                | `100`    | Rivin enimmäispituus ennen rivinvaihtoa.                                |
+| **tabWidth**                  | `2`      | Sisennystaso on 2 välilyöntiä.                                          |
+| **useTabs**                   | `false`  | Käytetään välilyöntejä sarkainten sijaan.                               |
+| **semi**                      | `true`   | Lisää puolipisteen jokaisen lauseen loppuun (.js).                            |
+| **singleQuote**               | `true`   | Käytetään yksittäisiä lainausmerkkejä `'teksti'` (.js).                       |
+| **trailingComma**             | `es5`    | Lisää pilkun viimeisenkin objektin tai taulukon jäsenen jälkeen (.js).         |
+| **bracketSpacing**            | `true`   | Lisää välit aaltosulkeiden sisään: `{ foo: bar }` (.js).                      |
+| **bracketSameLine**           | `true`   | HTML-elementtien sulkeva `>` pyritään pitämään samalla rivillä.         |
+| **arrowParens**               | `always` | Nuolifunktioissa pidetään sulkeet (`(x) => x`) (.js).                         |
+| **htmlWhitespaceSensitivity** | `strict` | HTML:n välilyöntejä tulkitaan tarkasti – vähentää turhia rivinvaihtoja. |
+| **endOfLine**                 | `lf`     | Käytetään Unix-tyyppistä rivinvaihtoa (`\n`) kaikissa tiedostoissa.     |
+
 ---
 
 # 📚 7. Lisämateriaalit
