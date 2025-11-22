@@ -185,7 +185,7 @@ _Päivitys V1.1 xx.xx.xxxx_
 ### 💻 Live Server  
 
 Mahdollistaa HTML-sivujen **paikallisen testauksen** suoraan selaimessa.  
-Kun lisäosa on asennettu, avaa projektin HTML-tiedosto ja paina **Go Live** editorin alareunasta.
+Kun lisäosa on asennettu, avaa projektin juuressa oleva index.html-tiedosto ja paina **Go Live** editorin alareunasta.
 
 
 
@@ -245,6 +245,21 @@ Oppaalla on oma YouTube-kanava, jota käytetään oppaan videoiden julkaisuun:
 
 ---
 
-# 📚 8. Lisämateriaalit
+# 🔐 8. Turvallisuus ja automaatio projektissa
+
+Repositoriossa on käytössä GitHubin automaatiotyökaluja, jotka tukevat turvallista ja ajantasaista kehitystä:
+
+**Dependabot** valvoo käytössä olevien GitHub Actions -workflowjen versioita ja
+  ehdottaa päivityksiä, kun uudempi ja turvallisempi versio on saatavilla.
+
+**Code scanning (CodeQL)** analysoi JavaScript-koodia ja tunnistaa mahdollisia virheitä ja tietoturvariskejä.
+
+**Secret scanning** havaitsee koodiin vahingossa päätyneitä salaisuuksia.
+
+Nämä työkalut toimivat taustalla ja auttavat pitämään oppaan koodipohjan turvallisena ja teknisesti ajan tasalla ilman jatkuvaa manuaalista valvontaa.
+
+---
+
+# 📚 9. Lisämateriaalit
 
 Gitin ja Githubin viralliset dokumentaatiot [oppaan linkit](https://lapinamk-gh-opas.github.io/advanced/further-info.html#links)-osiosta.
