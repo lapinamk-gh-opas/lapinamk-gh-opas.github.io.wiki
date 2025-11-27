@@ -11,9 +11,9 @@ CSS-tiedostot<br>
 
 **Eventit**:<br>
 ➡️ Laukaisee:<br>
-content:loaded<br>
+**content:loaded**<br>
 ➡️ Käyttää:<br>
-subContent:loaded — piilottaa latausruudun<br>
+**subContent:loaded** — piilottaa latausruudun<br>
 
 ### 2. 🧱 Uudelleenkäytettävien komponenttien lataaminen
 **includes.js** lisää DOM-puuhun:<br>
@@ -25,8 +25,8 @@ Notification-komponentin<br>
 
 **Eventit**:<br><br>
 ➡️ Laukaisee:<br>
-sidebar-component:loaded<br>
-sidebar:loaded<br>
+**sidebar-component:loaded**<br>
+**sidebar:loaded**<br>
 
 ### 3. 📚 Sidebarin toiminnallisuudet
 **sidebar.js** vastaa:<br>
@@ -38,10 +38,10 @@ korostaa aktiivisen sivun<br>
 
 **Eventit**:<br>
 ➡️ Käyttää: <br>
-sidebar-component:loaded — piilottaa latausruudun<br>
-sidebar:changed– käytetään sidebarin omiin animaatioihin ja elementtien piilottamiseen / näyttämiseen<br>
+**sidebar-component:loaded** — piilottaa latausruudun<br>
+**sidebar:changed** – käytetään sidebarin omiin animaatioihin ja elementtien piilottamiseen / näyttämiseen<br>
 ➡️ Laukaisee: <br>
-sidebar:changed<br>
+**sidebar:changed**<br>
 
 ### 4. 📄 Alisivujen lataus (subContent)
 **includeSubContent.js** + **navigationHelpers.js** hoitavat:<br>
@@ -51,9 +51,9 @@ sisällön kirjoittamisen <div id="content"><br>
 
 **Eventit**:<br>
 ➡️ Käyttää: <br>
-content:loaded - aloittaa sisällön lisäämisen näkyville<br>
+**content:loaded** - aloittaa sisällön lisäämisen näkyville<br>
 ➡️ Laukaisee: <br>
-subContent:loaded<br>
+**subContent:loaded**<br>
 
 ### 5. 📦 Haitarielementtien (accordion) lisääminen</h1>
 **accordion.js** hakee haitarin rungon (yhteinen template)<br>
@@ -64,13 +64,13 @@ lisää pitkille haitareille ”Sulje”-napin elementin alaosaan<br>
 
 **Eventit**:<br>
 ➡️ Käyttää: <br>
-subContent:loaded - Tuo haitarin rungon domiin<br>
-accordion:loaded - Lisää toiminnallisuudet ja sisällön<br>
-accordion:loaded, reusedAccordion:loaded - kuvien erikoistilanteiden käsittely<br>
-sidebar:changed, resize - kuvien erikoistilanteiden käsittely<br>
-accordion:loaded - pitkien elementtien ”Sulje”-nappi<br>
+**subContent:loaded** - Tuo haitarin rungon domiin<br>
+**accordion:loaded** - Lisää toiminnallisuudet ja sisällön<br>
+**accordion:loaded**, **reusedAccordion:loaded** - kuvien erikoistilanteiden käsittely<br>
+**sidebar:changed**, **resize** - kuvien erikoistilanteiden käsittely<br>
+**accordion:loaded** - pitkien elementtien ”Sulje”-nappi<br>
 ➡️ Laukaisee: <br>
-accordion:loaded<br>
+**accordion:loaded**<br>
 
 ### 6. 🔁 Uudelleen käytettävät haitarit
 **includeReusableAccordion.js**:<br>
@@ -80,9 +80,9 @@ lisää sen DOM:iin<br>
 
 **Eventit**:<br>
 ➡️ Käyttää: <br>
-accordion:loaded - lisää uudelleen käytettävän sisällön näkyville<br>
+**accordion:loaded** - lisää uudelleen käytettävän sisällön näkyville<br>
 ➡️ Laukaisee: <br>
-reusedAccordion:loaded<br>
+**reusedAccordion:loaded**<br>
 
 ### 7. 🔍 Kuvien zoomaus
 **touchZoom.js** huolehtii:<br>
@@ -92,8 +92,8 @@ animaatioista<br>
 
 **Eventit**:<br>
 ➡️ Käyttää: <br>
-subContent:loaded, accordion:loaded, reusedAccordion:loaded - lisää zoomaus logiikan kuville<br>
-touchstart, touchmove, touchend, touchcancel, mousedown, mousemove, mouseup - zoomauksen aktivointi ja deaktivointi<br>
+**subContent:loaded**, **accordion:loaded**, **reusedAccordion:loaded** - lisää zoomaus logiikan kuville<br>
+**touchstart**, **touchmove**, **touchend**, **touchcancel**, **mousedown**, **mousemove**, **mouseup** - zoomauksen aktivointi ja deaktivointi<br>
 
 ### 8. Navigointi nuolet
 **arrows.js** käyttää apunaan **navigationHelpers.js** tiedoston funktioita ja se huolehtii:<br>
@@ -103,16 +103,16 @@ navigointi nuolinäppäimillä<br>
 
 **Eventit**:<br>
 ➡️ Käyttää: <br>
-content:loaded - tarkastaa millä sivulla ja osassa ollaan<br>
-sidebar:loaded - hakee sidebarista kaikki linkit ja niiden nimet<br>
-links:loaded - hakee alisivujen nimet<br>
-subContent:loaded - lisää muotoilun aktiivisen sivun linkkiin<br>
-pages:loaded - muotoilee nappien tekstit ja piilottaa napin tarvittaessa<br>
-pages:loaded, keyup - aktivoi navigointi logiikan<br>
+**content:loaded** - tarkastaa millä sivulla ja osassa ollaan<br>
+**sidebar:loaded** - hakee sidebarista kaikki linkit ja niiden nimet<br>
+**links:loaded** - hakee alisivujen nimet<br>
+**subContent:loaded** - lisää muotoilun aktiivisen sivun linkkiin<br>
+**pages:loaded** - muotoilee nappien tekstit ja piilottaa napin tarvittaessa<br>
+**pages:loaded**, **keyup **- aktivoi navigointi logiikan<br>
 ➡️ Laukaisee: <br>
-links:loaded<br>
-pages:loaded<br>
-sidebar:loaded (jos epäonnistunut aikaisemmins)<br>
+**links:loaded**<br>
+**pages:loaded**<br>
+**sidebar:loaded** (jos epäonnistunut aikaisemmins)<br>
 
 ### 9. 📋 Code-elementtien kopiointi
 **copyCodeElements.js**:<br>
@@ -123,9 +123,9 @@ näyttää käyttöliittymäilmoituksen<br>
 
 **Eventit:**<br>
 ➡️ Käyttää: <br>
-subContent:loaded - lisää titlen kun code-elementit on ladattu<br>
-click - käynnistää kopiointi logiikan<br>
-beforeunload - sulkee ilmoituksen<br>
+**subContent:loaded** - lisää titlen kun code-elementit on ladattu<br>
+**click** - käynnistää kopiointi logiikan<br>
+**beforeunload **- sulkee ilmoituksen<br>
 
-JavaScript-tiedostot sisältävät myös kommentointia joilla niiden toimintaa on pyritty avaamaan.
+**JavaScript**-tiedostot sisältävät myös kommentointia joilla niiden toimintaa on pyritty avaamaan.
 Esimerkkejä modulaarisista komponenteista löytyy projektin kansiosta **/utils/models/**
