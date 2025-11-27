@@ -1,6 +1,13 @@
-# Welcome to the lapinamk-gh-opas.github.io wiki!
-
 # Lapin AMK Git & GitHub Opas
+
+### Welcome to the lapinamk-gh-opas.github.io wiki!
+
+Täältä löydät Lapin AMK:n Git & GitHub Oppaan ylläpitoa helpottamaan tarkoitetut ohjeet ja lisätiedot.
+
+### Sivut
+**Home** - Projektin kuvaus
+**Custom events & modularitys** - Kuvaus oppaan modulaarisuuden toteutuksesta
+**Update manual** - Oppaan sisällönhallinnan ohjeistus
 
 ### 📘 Projektin kuvaus
 
