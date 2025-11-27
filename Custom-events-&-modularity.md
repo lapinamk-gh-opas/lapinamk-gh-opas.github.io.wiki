@@ -95,7 +95,7 @@ animaatioista<br>
 **subContent:loaded**, **accordion:loaded**, **reusedAccordion:loaded** - lisää zoomaus logiikan kuville<br>
 **touchstart**, **touchmove**, **touchend**, **touchcancel**, **mousedown**, **mousemove**, **mouseup** - zoomauksen aktivointi ja deaktivointi<br><br>
 
-### 8. Navigointi nuolet
+### 8. 🗺️ Navigointi nuolet
 **arrows.js** käyttää apunaan **navigationHelpers.js** tiedoston funktioita ja se huolehtii:<br>
 sivun alaosan navigointinuolien logiikka<br>
 niissä näytettävät tekstit<br>
