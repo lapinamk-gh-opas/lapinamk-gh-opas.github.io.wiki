@@ -4,12 +4,12 @@
 
 Täältä löydät Lapin AMK:n Git & GitHub Oppaan ylläpitoa helpottamaan tarkoitetut ohjeet ja lisätiedot.
 
-### Sivut
-**Home** - Projektin kuvaus
-**Custom events & modularitys** - Kuvaus oppaan modulaarisuuden toteutuksesta
-**Update manual** - Oppaan sisällönhallinnan ohjeistus
+### 📘 Sivut
+**Home** - Projektin kuvaus.<br>
+**Custom events & modularitys** - Kuvaus oppaan modulaarisuuden toteutuksesta.<br>
+**Update manual** - Oppaan sisällönhallinnan ohjeistus.<br>
 
-### 📘 Projektin kuvaus
+### 🗂️ Projektin kuvaus
 
 Tämä projekti on Lapin ammattikorkeakoulun syventävän työharjoittelun yhteydessä toteutettu **Git- ja GitHub-opas**, joka on suunnattu opiskelijoille ja aloitteleville koodaajille. Oppaan tavoitteena on tarjota **selkeä, saavutettava ja käytännönläheinen** tapa oppia versionhallinnan perusteet ja GitHubin keskeiset toiminnot.
 
