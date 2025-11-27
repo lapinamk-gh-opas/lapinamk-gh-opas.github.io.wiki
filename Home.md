@@ -4,7 +4,7 @@
 
 Täältä löydät Lapin AMK:n Git & GitHub Oppaan ylläpitoa helpottamaan tarkoitetut ohjeet ja lisätiedot.
 
-### 📘 Sivut
+### 📘 Wikin sivut
 **Home** - Projektin kuvaus.<br>
 **Custom events & modularitys** - Kuvaus oppaan modulaarisuuden toteutuksesta.<br>
 **Update manual** - Oppaan sisällönhallinnan ohjeistus.<br>
