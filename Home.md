@@ -2,10 +2,6 @@
 
 # Lapin AMK Git & GitHub Opas
 
-### “Pohjoista tekoa”
-
-## 🇫🇮 Suomeksi
-
 ### 📘 Projektin kuvaus
 
 Tämä projekti on Lapin ammattikorkeakoulun syventävän työharjoittelun yhteydessä toteutettu **Git- ja GitHub-opas**, joka on suunnattu opiskelijoille ja aloitteleville koodaajille. Oppaan tavoitteena on tarjota **selkeä, saavutettava ja käytännönläheinen** tapa oppia versionhallinnan perusteet ja GitHubin keskeiset toiminnot.
