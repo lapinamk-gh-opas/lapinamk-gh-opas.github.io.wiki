@@ -116,7 +116,7 @@ navigointi nuolinäppäimillä<br>
 
 ### 9. 📋 Code-elementtien kopiointi
 **copyCodeElements.js**:<br>
-löytää kaikki <code>-tagit<br>
+löytää kaikki code-tagit<br>
 lisää niihin titlen kopioi
 lisää niihin klikkauskopioinnin<br>
 näyttää käyttöliittymäilmoituksen<br>
