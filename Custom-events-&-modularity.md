@@ -125,7 +125,7 @@ näyttää käyttöliittymäilmoituksen<br>
 ➡️ Käyttää: <br>
 **subContent:loaded** - lisää titlen kun code-elementit on ladattu<br>
 **click** - käynnistää kopiointi logiikan<br>
-**beforeunload **- sulkee ilmoituksen<br><br>
+**beforeunload** - sulkee ilmoituksen<br><br>
 
 **JavaScript**-tiedostot sisältävät myös kommentointia joilla niiden toimintaa on pyritty avaamaan.
 Esimerkkejä modulaarisista komponenteista löytyy projektin kansiosta **/utils/models/**
